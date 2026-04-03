@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+     <meta charset="UTF-8">
+    <title>Contato com a Terra Média</title>
+    <style>
+        .titulo_secundario {
+            background-color: #2F4F2F;
+            color: white;
+        }
+
+        #titulo_principal {
+            background-color: #8B6F1E;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div id="titulo_principal">
+    <h1>O senhor dos anéis</h1>
+    <h2>Uma das trilogias mais famosas do cinema</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="sinopse.html">Sinopse</a>
+        <a href="imagemfilme.html">Imagem do filme</a>
+        <a href="personagens.html">Personagens principais</a>
+        <a href="informacoes.html">Informações</a>
+        <a href="ordem.html">Ordem dos filmes</a>
+        <a href="curiosidades.html">Curiosidades</a>
+        <a href="impacto.html">Impacto Cultural</a>
+        <a href="index.html">Contato</a>
+    </nav>
+</div>
+
+<h1 class="titulo_secundario">Contato com a Terra Média</h1>
+<p>Use o formulário abaixo para enviar sua mensagem ao Conselho de Elrond.</p>
+
+<form action="" method="post">
+  <label for="namex">Nome na Terra Média:</label>
+  <input type="text" value="" minlength="3" maxlength="10" required placeholder="Ex: Aragorn, filho de Arathorn" title="Informe o nome" id="namex"> <br><br>
+
+  <label>Corvo eletrônico (E-mail):</label>
+  <input type="email" placeholder="seuemail@valfenda.com"><br><br>
+
+  <label>Ano de nascimento (para definir sua era):</label>
+  <input type="number">
+  <br><br>
+
+  <fieldset>
+  <label>Qual a sua raça?</label>
+  <br><br>
+  <input type="radio" name="suaraça" value="raça 1" id="raça1"><label for="raça1">Humano</label>
+  <input type="radio" name="suaraça" value="raça 2" id="raça2"><label for="raça2">Elfo</label>
+  <input type="radio" name="suaraça" value="raça 3" id="raça3"><label for="raça3">Anão</label>
+  <input type="radio" name="suaraça" value="raça 4" id="raça4"><label for="raça4">Hobbit</label>
+  </fieldset>
+
+  <label for="filmes">Escolha seu filme favorito</label>
+  <select required id="filmes">
+    <option value="filme1">A Sociedade do Anel</option>
+    <option value="filme2">As Duas Torres</option>
+    <option value="filme3">O Retorno do Rei</option>
+  </select><br><br>
+
+  <label for="LocalTerraM">Escolha um local da terra Média </label>
+  <select required id="LocalTerraM">
+    <option value="local1">Reinos dos Homens</option>
+    <option value="local2">Gondor</option>
+    <option value="local3">Rohan</option>
+    <option value="local4">Valfenda</option>
+    <option value="local5">Lothlórien</option>
+    <option value="local6">Outros</option>
+    <option value="local7">Mordor</option>
+    <option value="local8">Condado</option>
+  </select><br><br>
+
+    <fieldset>
+  <label>Suas Habilitades</label>
+  <br><br>
+  <input type="checkbox" name="SuaHabilitade" value="suahabilidade 1" id="suahabilidade1"><label for="suahabilidade1">Espada</label>
+  <input type="checkbox" name="SuaHabilitade" value="suahabilidade 2" id="suahabilidade2"><label for="suahabilidade2">Arco e Flexa</label>
+  <input type="checkbox" name="SuaHabilitade" value="suahabilidade 3" id="suahabilidade3"><label for="suahabilidade3">Magia</label>
+  <input type="checkbox" name="SuaHabilitade" value="suahabilidade 4" id="suahabilidade4"><label for="suahabilidade4">Furtividade Hobbit</label>
+  </fieldset>
+
+  <label for="coragem">Nível de coragem (1 a 10):</label>
+<input type="range" id="coragem" name="coragem" min="1" max="10" value="5">
+  </select><br><br>
+</form>
+
+<form action="" method="post">
+  <label for="namex">Seu reino de Origem:</label>
+  <input type="text" value="Texto" minlength="3" maxlength="10" placeholder="" title="Informe o nome" id="namex"><br><br>
+  
+  <label>Cor do seu manto :</label>
+  <input type="color"><br><br>
+
+  <label>Data de sua jornada:</label>
+  <input type="date"><br><br> 
+
+  <label>Envie uma relíquia:</label>
+  <input type="file"><br><br>
+
+  <label for="desejoterramedia">Mensagem ao Conselho</label><br>
+  <textarea name="desejoterramedia" id="desejoterramedia" minlength="10" maxlength="1000" rows="5" cols="70"></textarea><br>
+
+  <button type="reset">Apagar pergaminho</button>
+  <button type="submit">Enviar para Valfenda</button>
+
+</form>
+
+</body>
+</html>
