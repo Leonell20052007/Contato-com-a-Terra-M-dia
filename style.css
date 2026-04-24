@@ -1,0 +1,68 @@
+/* importar letra do google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+ /* . = ID 
+ # = div */
+
+.titulo_secundario {
+    background-color: #2F4F2F;
+    color: white;
+    }
+
+#titulo_principal {
+    background-color: #8B6F1E;
+    color: white;
+    }
+    body{
+        /* display: flex; */
+        /* flex-direction::column Usado para definir a direcao dos elementos que sao filhos de um displayflex */
+
+        background-color: rgb(0, 0, 0); /*cor de fundo*/
+        color: rgb(255,255,255); /*cor da fonte*/
+        font-family: "Roboto", sans-serif; /*fonte do texto no body */
+        font-size: 1rem ; /*Herda o tamanho do pai dele (no caso o body) com um multiplicador */
+        font-style: none; /*estilo da fonte: Italic - normal - oblique*/
+        line-height: 30px; /*Espacamento de linhas */
+        font-weight: 400; /*Negrito em CSS 100 a 900 bold e bolder*/
+        text-transform: none; /*Capitalizacao do texto: uppercase - lowercase e capitalize*/
+        text-decoration: none ; /*Sublinhado de texto: underline ou overline  double - dashed - dotted - wavy - none*/
+        word-spacing: normal; /*Espacamento entre palavras*/
+        letter-spacing: normal; /*Espacamento de letras*/
+        text-indent: 20px; /*espacamento de paragrafo primeira linha*/
+        text-align: none;    /*; Alinhamento do texto: left - right - justify e cente */
+
+
+        border-style: dashed; /*Estilo da borda: solid dashed dotted, double, ggroove, ridge, inset, outset */
+        border-width: 5px; /*Espessura da borda*/
+        border-color: rgb(255, 0, 0); /*Cor da borda*/
+        border: dashed 5px rgb(255, 4, 0);  /*Definir estilo, espessura e cor da borda numa mesma linha*/
+       
+        border-top: dotted 10px pink; /*Estilizar parte de cima da borda*/
+        border-bottom: solid 15px #fff000; /*Estilizar parte de baixo da borda*/
+        border-right: dashed 10px purple; /*Estilizar lado direito da borda*/
+
+        border-radius: 20px ; /*Arredondar cantos da borda - px / % -  */
+
+        margin: 20px ; /*Margem do lado GERA de FORA da borda*/
+
+        margin-right: 20px; /* Margem da direita fora da borda*/
+        margin-left: 20px; /* Margem da esquerda fora da borda*/
+        margin-top: 20px; /* Margem de cima fora da borda*/
+        margin-bottom: 20px; /* Margem de baixo fora da borda*/
+
+        padding: 10px; /* Margem DENTRO da borda*/
+        
+        padding-top: 10px;  /* Margem de cima DENTRO da borda*/
+        padding-bottom: 10px; /* Margem de baixo DENTRO da borda*/
+        padding-right: 10px; /* Margem de direita DENTRO da borda*/
+        padding-left: 10px; /*Margem de esquerda DENTRO da borda*/
+    }
+
+/* 
+.teste_display{
+    background-color: orange;
+    display: inline-block;
+    width: 300px;
+    height: none; */
+
+    /**/
